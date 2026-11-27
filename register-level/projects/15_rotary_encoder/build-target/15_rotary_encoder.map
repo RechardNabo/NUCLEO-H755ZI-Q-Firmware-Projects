@@ -1,0 +1,1577 @@
+Archive member included to satisfy reference by file (symbol)
+
+C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+dp/hard\libgcc.a(_aeabi_ldivmod.o)
+                              C:\Users\rnabo\AppData\Local\Temp\cc7TZyxJ.o (__aeabi_ldivmod)
+C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+dp/hard\libgcc.a(_udivmoddi4.o)
+                              C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+dp/hard\libgcc.a(_aeabi_ldivmod.o) (__udivmoddi4)
+C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+dp/hard\libgcc.a(_dvmd_tls.o)
+                              C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+dp/hard\libgcc.a(_aeabi_ldivmod.o) (__aeabi_ldiv0)
+C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-exit.o)
+                              C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard/crt0.o (exit)
+C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-findfp.o)
+                              C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-exit.o) (__stdio_exit_handler)
+C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-fwalk.o)
+                              C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-findfp.o) (_fwalk_sglue)
+C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-stdio.o)
+                              C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-findfp.o) (__sread)
+C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-memset.o)
+                              C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard/crt0.o (memset)
+C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-closer.o)
+                              C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-stdio.o) (_close_r)
+C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-reent.o)
+                              C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-closer.o) (errno)
+C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-impure.o)
+                              C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-reent.o) (_impure_ptr)
+C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-lseekr.o)
+                              C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-stdio.o) (_lseek_r)
+C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-readr.o)
+                              C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-stdio.o) (_read_r)
+C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-writer.o)
+                              C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-stdio.o) (_write_r)
+C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-init.o)
+                              C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard/crt0.o (__libc_init_array)
+C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-lock.o)
+                              C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-findfp.o) (__retarget_lock_init_recursive)
+C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-__call_atexit.o)
+                              C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-exit.o) (__call_exitprocs)
+C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-atexit.o)
+                              C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-__call_atexit.o) (atexit)
+C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-freer.o)
+                              C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-reent.o) (_free_r)
+C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-mallocr.o)
+                              C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-findfp.o) (_malloc_r)
+C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-mlock.o)
+                              C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-freer.o) (__malloc_lock)
+C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-fclose.o)
+                              C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-findfp.o) (_fclose_r)
+C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-fflush.o)
+                              C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-fclose.o) (__sflush_r)
+C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-sbrkr.o)
+                              C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-freer.o) (_sbrk_r)
+C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-fini.o)
+                              C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-__call_atexit.o) (__libc_fini_array)
+C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-sysconf.o)
+                              C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-freer.o) (sysconf)
+C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-__atexit.o)
+                              C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-atexit.o) (__register_exitproc)
+C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-errno.o)
+                              C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-sysconf.o) (__errno)
+C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libnosys.a(close.o)
+                              C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-closer.o) (_close)
+C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libnosys.a(lseek.o)
+                              C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-lseekr.o) (_lseek)
+C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libnosys.a(read.o)
+                              C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-readr.o) (_read)
+C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libnosys.a(sbrk.o)
+                              C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-sbrkr.o) (_sbrk)
+C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libnosys.a(write.o)
+                              C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-writer.o) (_write)
+C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libnosys.a(_exit.o)
+                              C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-exit.o) (_exit)
+
+Discarded input sections
+
+ .gnu.warning._close
+                0x00000000        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libnosys.a(close.o)
+ .gnu.warning._lseek
+                0x00000000        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libnosys.a(lseek.o)
+ .gnu.warning._read
+                0x00000000        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libnosys.a(read.o)
+ .gnu.warning._write
+                0x00000000        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libnosys.a(write.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+RAM_D1           0x24000000         0x00080000         xrw
+FLASH            0x08000000         0x00100000         xr
+DTCMRAM          0x20000000         0x00020000         xrw
+RAM_D2           0x30000000         0x00048000         xrw
+RAM_D3           0x38000000         0x00010000         xrw
+ITCMRAM          0x00000000         0x00010000         xrw
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+dp/hard/crti.o
+LOAD C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+dp/hard/crtbegin.o
+LOAD C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard/crt0.o
+LOAD C:\Users\rnabo\AppData\Local\Temp\ccqHtngl.o
+LOAD C:\Users\rnabo\AppData\Local\Temp\ccPTVWE1.o
+LOAD C:\Users\rnabo\AppData\Local\Temp\ccmu40WQ.o
+LOAD C:\Users\rnabo\AppData\Local\Temp\cc7TZyxJ.o
+LOAD C:\Users\rnabo\AppData\Local\Temp\cccUs5LJ.o
+LOAD C:\Users\rnabo\AppData\Local\Temp\ccXxNyRR.o
+LOAD C:\Users\rnabo\AppData\Local\Temp\cc3tODEV.o
+LOAD C:\Users\rnabo\AppData\Local\Temp\ccFifWS6.o
+LOAD C:\Users\rnabo\AppData\Local\Temp\ccRxsfsm.o
+LOAD C:\Users\rnabo\AppData\Local\Temp\cc9DnY7K.o
+LOAD C:\Users\rnabo\AppData\Local\Temp\cc9ubNLg.o
+LOAD C:\Users\rnabo\AppData\Local\Temp\ccRIBT4V.o
+LOAD C:\Users\rnabo\AppData\Local\Temp\ccNFxAHF.o
+LOAD C:\Users\rnabo\AppData\Local\Temp\cc9V2jpt.o
+LOAD C:\Users\rnabo\AppData\Local\Temp\ccd3LgKp.o
+LOAD C:\Users\rnabo\AppData\Local\Temp\ccX99bNp.o
+LOAD C:\Users\rnabo\AppData\Local\Temp\cc79VgIx.o
+LOAD C:\Users\rnabo\AppData\Local\Temp\ccEbLPYB.o
+LOAD C:\Users\rnabo\AppData\Local\Temp\cc51FzuO.o
+LOAD C:\Users\rnabo\AppData\Local\Temp\cc4DQJD4.o
+START GROUP
+LOAD C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+dp/hard\libgcc.a
+LOAD C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a
+LOAD C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libc.a
+END GROUP
+START GROUP
+LOAD C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+dp/hard\libgcc.a
+LOAD C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libc.a
+LOAD C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libnosys.a
+END GROUP
+LOAD C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+dp/hard/crtend.o
+LOAD C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+dp/hard/crtn.o
+                0x24080000                        _estack = (ORIGIN (RAM_D1) + LENGTH (RAM_D1))
+                0x00000200                        _Min_Heap_Size = 0x200
+                0x00000400                        _Min_Stack_Size = 0x400
+
+.isr_vector     0x08000000      0x298
+                0x08000000                        . = ALIGN (0x4)
+ *(.isr_vector)
+ .isr_vector    0x08000000      0x298 C:\Users\rnabo\AppData\Local\Temp\cc4DQJD4.o
+                0x08000000                g_pfnVectors
+                0x08000298                        . = ALIGN (0x4)
+
+.text           0x08000298     0x27f8
+                0x08000298                        . = ALIGN (0x4)
+ *(.text)
+ .text          0x08000298        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+dp/hard/crti.o
+ .text          0x08000298       0x40 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+dp/hard/crtbegin.o
+ .text          0x080002d8       0x7c C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard/crt0.o
+                0x080002d8                _stack_init
+                0x080002e0                _start
+                0x080002e0                _mainCRTStartup
+ .text          0x08000354       0x1a C:\Users\rnabo\AppData\Local\Temp\ccqHtngl.o
+                0x08000354                main
+ .text          0x0800036e       0x8c C:\Users\rnabo\AppData\Local\Temp\ccPTVWE1.o
+                0x0800036e                rotary_encoder_app_init
+                0x080003aa                rotary_encoder_app_step
+                0x080003f6                rotary_encoder_app_position
+ .text          0x080003fa       0x8a C:\Users\rnabo\AppData\Local\Temp\ccmu40WQ.o
+                0x080003fa                dig_in_init
+                0x0800042a                dig_in_sample
+                0x08000476                dig_in_state
+ .text          0x08000484       0x8c C:\Users\rnabo\AppData\Local\Temp\cc7TZyxJ.o
+                0x08000484                analog_in_init
+                0x080004aa                analog_in_scale
+                0x080004cc                analog_in_read_raw
+                0x080004ea                analog_in_read_scaled
+ .text          0x08000510       0x78 C:\Users\rnabo\AppData\Local\Temp\cccUs5LJ.o
+                0x08000510                dig_out_init
+                0x08000548                dig_out_set
+                0x08000566                dig_out_toggle
+                0x0800057a                dig_out_is_on
+ .text          0x08000588      0x1b0 C:\Users\rnabo\AppData\Local\Temp\ccXxNyRR.o
+                0x08000588                pwm_out_init_channel
+                0x080005b6                pwm_out_set_permille
+                0x080005da                rgb_led_set
+                0x08000628                rgb_led_off
+                0x08000636                rgb_led_init
+                0x0800068c                buzzer_init
+                0x080006d6                buzzer_tone
+                0x0800070e                buzzer_off
+ .text          0x08000738       0xb0 C:\Users\rnabo\AppData\Local\Temp\cc3tODEV.o
+                0x08000738                quad_enc_init
+                0x08000778                quad_enc_sample
+                0x080007c8                quad_enc_count
+                0x080007d2                quad_enc_detents
+                0x080007dc                quad_enc_reset
+ .text          0x080007e8      0x17c C:\Users\rnabo\AppData\Local\Temp\ccFifWS6.o
+                0x080007e8                kit_info
+                0x08000810                kit_default_pin
+                0x08000868                kit_dig_in_config
+                0x080008e8                kit_analog_config
+                0x08000948                kit_dig_out_config
+ .text          0x08000964       0x46 C:\Users\rnabo\AppData\Local\Temp\ccRxsfsm.o
+                0x08000964                devpal_pin_input
+                0x08000978                devpal_pin_output
+                0x0800098c                devpal_pin_write
+                0x0800099c                devpal_pin_read
+ *fill*         0x080009aa        0x2 
+ .text          0x080009ac      0x214 C:\Users\rnabo\AppData\Local\Temp\cc9DnY7K.o
+                0x08000a64                stm_gpio_set_output
+                0x08000a96                stm_gpio_set_input
+                0x08000ac2                stm_gpio_write
+                0x08000af2                stm_gpio_toggle
+                0x08000b98                stm_gpio_read
+ .text          0x08000bc0       0xa8 C:\Users\rnabo\AppData\Local\Temp\cc9ubNLg.o
+                0x08000bc0                stm_adc_init
+                0x08000c24                stm_adc_read_channel
+ .text          0x08000c68      0x230 C:\Users\rnabo\AppData\Local\Temp\ccRIBT4V.o
+                0x08000d64                stm_tim_solve
+                0x08000da4                stm_tim_pwm_init
+                0x08000e36                stm_tim_set_duty_permille
+ .text          0x08000e98       0x38 C:\Users\rnabo\AppData\Local\Temp\ccNFxAHF.o
+                0x08000e98                blink_init
+                0x08000ea6                blink_step
+                0x08000ec8                blink_stop
+ .text          0x08000ed0       0x24 C:\Users\rnabo\AppData\Local\Temp\cc9V2jpt.o
+                0x08000ed0                edge_count_init
+                0x08000ed8                edge_count_step
+ .text          0x08000ef4       0x3a C:\Users\rnabo\AppData\Local\Temp\ccd3LgKp.o
+                0x08000ef4                hysteresis_init
+                0x08000efe                hysteresis_step
+                0x08000f20                hysteresis_state
+ *fill*         0x08000f2e        0x2 
+ .text          0x08000f30       0x58 C:\Users\rnabo\AppData\Local\Temp\ccX99bNp.o
+                0x08000f30                colorwheel_rgb
+ .text          0x08000f88       0x28 C:\Users\rnabo\AppData\Local\Temp\cc79VgIx.o
+                0x08000f88                sequencer_init
+                0x08000f92                sequencer_next
+                0x08000fac                sequencer_position
+ .text          0x08000fb0       0x4a C:\Users\rnabo\AppData\Local\Temp\ccEbLPYB.o
+                0x08000fb0                peak_detect_init
+                0x08000fbe                peak_detect_step
+ *fill*         0x08000ffa        0x2 
+ .text          0x08000ffc      0x31c C:\Users\rnabo\AppData\Local\Temp\cc51FzuO.o
+                0x08000ffc                SystemInit
+                0x08001104                SystemCoreClockUpdate
+                0x08001314                ExitRun0Mode
+ .text          0x08001318       0x14 C:\Users\rnabo\AppData\Local\Temp\cc4DQJD4.o
+ .text          0x0800132c       0xa0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+dp/hard\libgcc.a(_aeabi_ldivmod.o)
+                0x0800132c                __aeabi_ldivmod
+ .text          0x080013cc      0x2f8 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+dp/hard\libgcc.a(_udivmoddi4.o)
+                0x080013cc                __udivmoddi4
+ .text          0x080016c4        0x4 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+dp/hard\libgcc.a(_dvmd_tls.o)
+                0x080016c4                __aeabi_idiv0
+                0x080016c4                __aeabi_ldiv0
+ .text          0x080016c8        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-exit.o)
+ .text          0x080016c8        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-findfp.o)
+ .text          0x080016c8        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-fwalk.o)
+ .text          0x080016c8        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-stdio.o)
+ .text          0x080016c8        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-memset.o)
+ .text          0x080016c8        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-closer.o)
+ .text          0x080016c8        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-reent.o)
+ .text          0x080016c8        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-impure.o)
+ .text          0x080016c8        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-lseekr.o)
+ .text          0x080016c8        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-readr.o)
+ .text          0x080016c8        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-writer.o)
+ .text          0x080016c8        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-init.o)
+ .text          0x080016c8        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-lock.o)
+ .text          0x080016c8        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-__call_atexit.o)
+ .text          0x080016c8        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-atexit.o)
+ .text          0x080016c8        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-freer.o)
+ .text          0x080016c8        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-mallocr.o)
+ .text          0x080016c8        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-mlock.o)
+ .text          0x080016c8        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-fclose.o)
+ .text          0x080016c8        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-fflush.o)
+ .text          0x080016c8        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-sbrkr.o)
+ .text          0x080016c8        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-fini.o)
+ .text          0x080016c8        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-sysconf.o)
+ .text          0x080016c8        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-__atexit.o)
+ .text          0x080016c8        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-errno.o)
+ .text          0x080016c8        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libnosys.a(close.o)
+ .text          0x080016c8        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libnosys.a(lseek.o)
+ .text          0x080016c8        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libnosys.a(read.o)
+ .text          0x080016c8        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libnosys.a(sbrk.o)
+ .text          0x080016c8        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libnosys.a(write.o)
+ .text          0x080016c8        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libnosys.a(_exit.o)
+ .text          0x080016c8        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+dp/hard/crtend.o
+ .text          0x080016c8        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+dp/hard/crtn.o
+ *(.text*)
+ .text.Reset_Handler
+                0x080016c8       0x54 C:\Users\rnabo\AppData\Local\Temp\cc4DQJD4.o
+                0x080016c8                Reset_Handler
+ .text.Default_Handler
+                0x0800171c        0x2 C:\Users\rnabo\AppData\Local\Temp\cc4DQJD4.o
+                0x0800171c                RTC_Alarm_IRQHandler
+                0x0800171c                HASH_RNG_IRQHandler
+                0x0800171c                EXTI2_IRQHandler
+                0x0800171c                TIM8_CC_IRQHandler
+                0x0800171c                HRTIM1_Master_IRQHandler
+                0x0800171c                DebugMon_Handler
+                0x0800171c                UART8_IRQHandler
+                0x0800171c                SPI4_IRQHandler
+                0x0800171c                TIM1_CC_IRQHandler
+                0x0800171c                BDMA_Channel6_IRQHandler
+                0x0800171c                DMA2_Stream5_IRQHandler
+                0x0800171c                HardFault_Handler
+                0x0800171c                HRTIM1_FLT_IRQHandler
+                0x0800171c                JPEG_IRQHandler
+                0x0800171c                DMA1_Stream5_IRQHandler
+                0x0800171c                SysTick_Handler
+                0x0800171c                BDMA_Channel1_IRQHandler
+                0x0800171c                HRTIM1_TIMD_IRQHandler
+                0x0800171c                TAMP_STAMP_IRQHandler
+                0x0800171c                PendSV_Handler
+                0x0800171c                NMI_Handler
+                0x0800171c                EXTI3_IRQHandler
+                0x0800171c                LPTIM4_IRQHandler
+                0x0800171c                TIM8_TRG_COM_TIM14_IRQHandler
+                0x0800171c                LPTIM2_IRQHandler
+                0x0800171c                DFSDM1_FLT1_IRQHandler
+                0x0800171c                DMAMUX2_OVR_IRQHandler
+                0x0800171c                TIM8_UP_TIM13_IRQHandler
+                0x0800171c                I2C3_ER_IRQHandler
+                0x0800171c                DFSDM1_FLT2_IRQHandler
+                0x0800171c                MDMA_IRQHandler
+                0x0800171c                LPTIM3_IRQHandler
+                0x0800171c                HSEM1_IRQHandler
+                0x0800171c                EXTI0_IRQHandler
+                0x0800171c                I2C2_EV_IRQHandler
+                0x0800171c                DMA1_Stream2_IRQHandler
+                0x0800171c                FPU_IRQHandler
+                0x0800171c                OTG_HS_WKUP_IRQHandler
+                0x0800171c                FDCAN1_IT1_IRQHandler
+                0x0800171c                UsageFault_Handler
+                0x0800171c                LTDC_ER_IRQHandler
+                0x0800171c                DMA2_Stream2_IRQHandler
+                0x0800171c                HRTIM1_TIME_IRQHandler
+                0x0800171c                SPI1_IRQHandler
+                0x0800171c                TIM6_DAC_IRQHandler
+                0x0800171c                DCMI_IRQHandler
+                0x0800171c                HRTIM1_TIMC_IRQHandler
+                0x0800171c                DMA2_Stream3_IRQHandler
+                0x0800171c                SAI2_IRQHandler
+                0x0800171c                DFSDM1_FLT3_IRQHandler
+                0x0800171c                USART6_IRQHandler
+                0x0800171c                TIM17_IRQHandler
+                0x0800171c                USART3_IRQHandler
+                0x0800171c                BDMA_Channel7_IRQHandler
+                0x0800171c                CRYP_IRQHandler
+                0x0800171c                LPTIM5_IRQHandler
+                0x0800171c                UART5_IRQHandler
+                0x0800171c                ADC3_IRQHandler
+                0x0800171c                DMA2_Stream0_IRQHandler
+                0x0800171c                TIM4_IRQHandler
+                0x0800171c                BDMA_Channel2_IRQHandler
+                0x0800171c                QUADSPI_IRQHandler
+                0x0800171c                I2C1_EV_IRQHandler
+                0x0800171c                DMA1_Stream6_IRQHandler
+                0x0800171c                DMAMUX1_OVR_IRQHandler
+                0x0800171c                DMA1_Stream1_IRQHandler
+                0x0800171c                TIM16_IRQHandler
+                0x0800171c                UART4_IRQHandler
+                0x0800171c                BDMA_Channel5_IRQHandler
+                0x0800171c                TIM3_IRQHandler
+                0x0800171c                RCC_IRQHandler
+                0x0800171c                TIM8_BRK_TIM12_IRQHandler
+                0x0800171c                TIM1_TRG_COM_IRQHandler
+                0x0800171c                Default_Handler
+                0x0800171c                ECC_IRQHandler
+                0x0800171c                CEC_IRQHandler
+                0x0800171c                EXTI15_10_IRQHandler
+                0x0800171c                BDMA_Channel0_IRQHandler
+                0x0800171c                ADC_IRQHandler
+                0x0800171c                DMA1_Stream7_IRQHandler
+                0x0800171c                HRTIM1_TIMA_IRQHandler
+                0x0800171c                SPI5_IRQHandler
+                0x0800171c                TIM7_IRQHandler
+                0x0800171c                SDMMC1_IRQHandler
+                0x0800171c                TIM5_IRQHandler
+                0x0800171c                DMA2_Stream7_IRQHandler
+                0x0800171c                TIM15_IRQHandler
+                0x0800171c                PVD_AVD_IRQHandler
+                0x0800171c                I2C3_EV_IRQHandler
+                0x0800171c                EXTI9_5_IRQHandler
+                0x0800171c                RTC_WKUP_IRQHandler
+                0x0800171c                LTDC_IRQHandler
+                0x0800171c                SAI3_IRQHandler
+                0x0800171c                ETH_WKUP_IRQHandler
+                0x0800171c                SPDIF_RX_IRQHandler
+                0x0800171c                SPI2_IRQHandler
+                0x0800171c                OTG_HS_EP1_IN_IRQHandler
+                0x0800171c                MemManage_Handler
+                0x0800171c                DMA1_Stream0_IRQHandler
+                0x0800171c                SVC_Handler
+                0x0800171c                CRS_IRQHandler
+                0x0800171c                CM7_SEV_IRQHandler
+                0x0800171c                EXTI4_IRQHandler
+                0x0800171c                CM4_SEV_IRQHandler
+                0x0800171c                HRTIM1_TIMB_IRQHandler
+                0x0800171c                FDCAN2_IT1_IRQHandler
+                0x0800171c                ETH_IRQHandler
+                0x0800171c                TIM1_UP_IRQHandler
+                0x0800171c                WWDG_RST_IRQHandler
+                0x0800171c                BDMA_Channel4_IRQHandler
+                0x0800171c                OTG_HS_EP1_OUT_IRQHandler
+                0x0800171c                WWDG_IRQHandler
+                0x0800171c                SPI6_IRQHandler
+                0x0800171c                MDIOS_IRQHandler
+                0x0800171c                I2C4_EV_IRQHandler
+                0x0800171c                FDCAN2_IT0_IRQHandler
+                0x0800171c                LPUART1_IRQHandler
+                0x0800171c                FDCAN1_IT0_IRQHandler
+                0x0800171c                TIM2_IRQHandler
+                0x0800171c                OTG_FS_WKUP_IRQHandler
+                0x0800171c                OTG_HS_IRQHandler
+                0x0800171c                HSEM2_IRQHandler
+                0x0800171c                DMA2D_IRQHandler
+                0x0800171c                TIM1_BRK_IRQHandler
+                0x0800171c                EXTI1_IRQHandler
+                0x0800171c                SDMMC2_IRQHandler
+                0x0800171c                OTG_FS_EP1_OUT_IRQHandler
+                0x0800171c                BDMA_Channel3_IRQHandler
+                0x0800171c                HOLD_CORE_IRQHandler
+                0x0800171c                UART7_IRQHandler
+                0x0800171c                MDIOS_WKUP_IRQHandler
+                0x0800171c                USART2_IRQHandler
+                0x0800171c                DFSDM1_FLT0_IRQHandler
+                0x0800171c                SAI4_IRQHandler
+                0x0800171c                I2C2_ER_IRQHandler
+                0x0800171c                DMA2_Stream1_IRQHandler
+                0x0800171c                FLASH_IRQHandler
+                0x0800171c                DMA2_Stream4_IRQHandler
+                0x0800171c                BusFault_Handler
+                0x0800171c                USART1_IRQHandler
+                0x0800171c                OTG_FS_IRQHandler
+                0x0800171c                SPI3_IRQHandler
+                0x0800171c                WAKEUP_PIN_IRQHandler
+                0x0800171c                DMA1_Stream4_IRQHandler
+                0x0800171c                OTG_FS_EP1_IN_IRQHandler
+                0x0800171c                I2C1_ER_IRQHandler
+                0x0800171c                FMC_IRQHandler
+                0x0800171c                FDCAN_CAL_IRQHandler
+                0x0800171c                SWPMI1_IRQHandler
+                0x0800171c                COMP1_IRQHandler
+                0x0800171c                LPTIM1_IRQHandler
+                0x0800171c                I2C4_ER_IRQHandler
+                0x0800171c                DMA2_Stream6_IRQHandler
+                0x0800171c                SAI1_IRQHandler
+                0x0800171c                DMA1_Stream3_IRQHandler
+ *fill*         0x0800171e        0x2 
+ .text.exit     0x08001720       0x1c C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-exit.o)
+                0x08001720                exit
+ .text.stdio_exit_handler
+                0x0800173c       0x18 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-findfp.o)
+ .text.cleanup_stdio
+                0x08001754       0x40 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-findfp.o)
+ .text.__fp_lock
+                0x08001794       0x1c C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-findfp.o)
+ .text.__fp_unlock
+                0x080017b0       0x1c C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-findfp.o)
+ .text.global_stdio_init.part.0
+                0x080017cc       0xf0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-findfp.o)
+ .text.__sfp    0x080018bc       0xc0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-findfp.o)
+                0x080018bc                __sfp
+ .text.__sinit  0x0800197c       0x3c C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-findfp.o)
+                0x0800197c                __sinit
+ .text.__sfp_lock_acquire
+                0x080019b8        0xc C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-findfp.o)
+                0x080019b8                __sfp_lock_acquire
+ .text.__sfp_lock_release
+                0x080019c4        0xc C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-findfp.o)
+                0x080019c4                __sfp_lock_release
+ .text.__fp_lock_all
+                0x080019d0       0x24 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-findfp.o)
+                0x080019d0                __fp_lock_all
+ .text.__fp_unlock_all
+                0x080019f4       0x24 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-findfp.o)
+                0x080019f4                __fp_unlock_all
+ .text._fwalk_sglue
+                0x08001a18       0x44 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-fwalk.o)
+                0x08001a18                _fwalk_sglue
+ .text.__sread  0x08001a5c       0x24 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-stdio.o)
+                0x08001a5c                __sread
+ .text.__seofread
+                0x08001a80        0x4 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-stdio.o)
+                0x08001a80                __seofread
+ .text.__swrite
+                0x08001a84       0x40 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-stdio.o)
+                0x08001a84                __swrite
+ .text.__sseek  0x08001ac4       0x24 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-stdio.o)
+                0x08001ac4                __sseek
+ .text.__sclose
+                0x08001ae8        0x8 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-stdio.o)
+                0x08001ae8                __sclose
+ .text.memset   0x08001af0       0x9c C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-memset.o)
+                0x08001af0                memset
+ .text._close_r
+                0x08001b8c       0x24 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-closer.o)
+                0x08001b8c                _close_r
+ .text._reclaim_reent
+                0x08001bb0       0x6c C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-reent.o)
+                0x08001bb0                _reclaim_reent
+ .text._lseek_r
+                0x08001c1c       0x2c C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-lseekr.o)
+                0x08001c1c                _lseek_r
+ .text._read_r  0x08001c48       0x2c C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-readr.o)
+                0x08001c48                _read_r
+ .text._write_r
+                0x08001c74       0x2c C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-writer.o)
+                0x08001c74                _write_r
+ .text.__libc_init_array
+                0x08001ca0       0x50 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-init.o)
+                0x08001ca0                __libc_init_array
+ .text.__retarget_lock_init
+                0x08001cf0        0x4 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-lock.o)
+                0x08001cf0                __retarget_lock_init
+ .text.__retarget_lock_init_recursive
+                0x08001cf4        0x4 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-lock.o)
+                0x08001cf4                __retarget_lock_init_recursive
+ .text.__retarget_lock_close
+                0x08001cf8        0x4 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-lock.o)
+                0x08001cf8                __retarget_lock_close
+ .text.__retarget_lock_close_recursive
+                0x08001cfc        0x4 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-lock.o)
+                0x08001cfc                __retarget_lock_close_recursive
+ .text.__retarget_lock_acquire
+                0x08001d00        0x4 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-lock.o)
+                0x08001d00                __retarget_lock_acquire
+ .text.__retarget_lock_acquire_recursive
+                0x08001d04        0x4 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-lock.o)
+                0x08001d04                __retarget_lock_acquire_recursive
+ .text.__retarget_lock_try_acquire
+                0x08001d08        0x4 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-lock.o)
+                0x08001d08                __retarget_lock_try_acquire
+ .text.__retarget_lock_try_acquire_recursive
+                0x08001d0c        0x4 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-lock.o)
+                0x08001d0c                __retarget_lock_try_acquire_recursive
+ .text.__retarget_lock_release
+                0x08001d10        0x4 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-lock.o)
+                0x08001d10                __retarget_lock_release
+ .text.__retarget_lock_release_recursive
+                0x08001d14        0x4 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-lock.o)
+                0x08001d14                __retarget_lock_release_recursive
+ .text.startup.register_fini
+                0x08001d18       0x14 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-__call_atexit.o)
+ .text.__call_exitprocs
+                0x08001d2c       0xc0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-__call_atexit.o)
+                0x08001d2c                __call_exitprocs
+ .text.atexit   0x08001dec        0xc C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-atexit.o)
+                0x08001dec                atexit
+ .text._malloc_trim_r
+                0x08001df8       0xb8 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-freer.o)
+                0x08001df8                _malloc_trim_r
+ .text._free_r  0x08001eb0      0x1f0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-freer.o)
+                0x08001eb0                _free_r
+ .text._malloc_r
+                0x080020a0      0x598 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-mallocr.o)
+                0x080020a0                _malloc_r
+ .text.__malloc_lock
+                0x08002638        0xc C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-mlock.o)
+                0x08002638                __malloc_lock
+ .text.__malloc_unlock
+                0x08002644        0xc C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-mlock.o)
+                0x08002644                __malloc_unlock
+ .text._fclose_r
+                0x08002650       0xc0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-fclose.o)
+                0x08002650                _fclose_r
+ .text.fclose   0x08002710       0x10 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-fclose.o)
+                0x08002710                fclose
+ .text.__sflush_r
+                0x08002720      0x138 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-fflush.o)
+                0x08002720                __sflush_r
+ .text._fflush_r
+                0x08002858       0x54 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-fflush.o)
+                0x08002858                _fflush_r
+ .text.fflush   0x080028ac       0x74 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-fflush.o)
+                0x080028ac                fflush
+ .text._sbrk_r  0x08002920       0x24 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-sbrkr.o)
+                0x08002920                _sbrk_r
+ .text.__libc_fini_array
+                0x08002944       0x28 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-fini.o)
+                0x08002944                __libc_fini_array
+ .text.sysconf  0x0800296c       0x1c C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-sysconf.o)
+                0x0800296c                sysconf
+ .text.__register_exitproc
+                0x08002988       0x80 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-__atexit.o)
+                0x08002988                __register_exitproc
+ .text.__errno  0x08002a08        0xc C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-errno.o)
+                0x08002a08                __errno
+ .text._close   0x08002a14       0x10 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libnosys.a(close.o)
+                0x08002a14                _close
+ .text._lseek   0x08002a24       0x10 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libnosys.a(lseek.o)
+                0x08002a24                _lseek
+ .text._read    0x08002a34       0x10 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libnosys.a(read.o)
+                0x08002a34                _read
+ .text._sbrk    0x08002a44       0x1c C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libnosys.a(sbrk.o)
+                0x08002a44                _sbrk
+ .text._write   0x08002a60       0x10 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libnosys.a(write.o)
+                0x08002a60                _write
+ .text._exit    0x08002a70        0x4 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libnosys.a(_exit.o)
+                0x08002a70                _exit
+ *(.glue_7)
+ .glue_7        0x08002a74        0x0 linker stubs
+ *(.glue_7t)
+ .glue_7t       0x08002a74        0x0 linker stubs
+ *(.eh_frame)
+ .eh_frame      0x08002a74        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+dp/hard/crtbegin.o
+ .eh_frame      0x08002a74        0x4 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+dp/hard/crtend.o
+ *(.init)
+ .init          0x08002a78        0x4 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+dp/hard/crti.o
+                0x08002a78                _init
+ .init          0x08002a7c        0x8 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+dp/hard/crtn.o
+ *(.fini)
+ .fini          0x08002a84        0x4 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+dp/hard/crti.o
+                0x08002a84                _fini
+ .fini          0x08002a88        0x8 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+dp/hard/crtn.o
+                0x08002a90                        . = ALIGN (0x4)
+                0x08002a90                        _etext = .
+
+.vfp11_veneer   0x08002a90        0x0
+ .vfp11_veneer  0x08002a90        0x0 linker stubs
+
+.v4_bx          0x08002a90        0x0
+ .v4_bx         0x08002a90        0x0 linker stubs
+
+.iplt           0x08002a90        0x0
+ .iplt          0x08002a90        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+dp/hard/crtbegin.o
+
+.rodata         0x08002a90      0x54c
+                0x08002a90                        . = ALIGN (0x4)
+ *(.rodata)
+ .rodata        0x08002a90       0x24 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+dp/hard/crtbegin.o
+ .rodata        0x08002ab4       0x10 C:\Users\rnabo\AppData\Local\Temp\cc3tODEV.o
+ .rodata        0x08002ac4      0x1a4 C:\Users\rnabo\AppData\Local\Temp\ccFifWS6.o
+ .rodata        0x08002c68       0x80 C:\Users\rnabo\AppData\Local\Temp\cc9DnY7K.o
+ .rodata        0x08002ce8       0x10 C:\Users\rnabo\AppData\Local\Temp\cc51FzuO.o
+                0x08002ce8                D1CorePrescTable
+ .rodata        0x08002cf8       0x24 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+dp/hard/crtend.o
+ *(.rodata*)
+ .rodata.str1.4
+                0x08002d1c      0x2be C:\Users\rnabo\AppData\Local\Temp\ccFifWS6.o
+                0x08002fdc                        . = ALIGN (0x4)
+ *fill*         0x08002fda        0x2 
+
+.ARM.extab      0x08002fdc        0x0
+                0x08002fdc                        . = ALIGN (0x4)
+ *(.ARM.extab* .gnu.linkonce.armextab.*)
+ .ARM.extab     0x08002fdc        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard/crt0.o
+ .ARM.extab     0x08002fdc        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+dp/hard\libgcc.a(_udivmoddi4.o)
+                0x08002fdc                        . = ALIGN (0x4)
+
+.ARM            0x08002fdc        0x8
+                0x08002fdc                        . = ALIGN (0x4)
+                0x08002fdc                        __exidx_start = .
+ *(.ARM.exidx*)
+ .ARM.exidx     0x08002fdc        0x8 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard/crt0.o
+                                 0x10 (size before relaxing)
+ .ARM.exidx     0x08002fe4        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+dp/hard\libgcc.a(_udivmoddi4.o)
+                                  0x8 (size before relaxing)
+                0x08002fe4                        __exidx_end = .
+                0x08002fe4                        . = ALIGN (0x4)
+
+.preinit_array  0x08002fe4        0x0
+                0x08002fe4                        . = ALIGN (0x4)
+                0x08002fe4                        PROVIDE (__preinit_array_start = .)
+ *(.preinit_array*)
+                0x08002fe4                        PROVIDE (__preinit_array_end = .)
+                0x08002fe4                        . = ALIGN (0x4)
+
+.init_array     0x08002fe4        0x8
+                0x08002fe4                        . = ALIGN (0x4)
+                0x08002fe4                        PROVIDE (__init_array_start = .)
+ *(SORT_BY_NAME(.init_array.*))
+ .init_array.00000
+                0x08002fe4        0x4 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-__call_atexit.o)
+ *(.init_array*)
+ .init_array    0x08002fe8        0x4 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+dp/hard/crtbegin.o
+                0x08002fec                        PROVIDE (__init_array_end = .)
+                0x08002fec                        . = ALIGN (0x4)
+
+.fini_array     0x08002fec        0x4
+                0x08002fec                        . = ALIGN (0x4)
+                0x08002fec                        PROVIDE (__fini_array_start = .)
+ *(SORT_BY_NAME(.fini_array.*))
+ *(.fini_array*)
+ .fini_array    0x08002fec        0x4 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+dp/hard/crtbegin.o
+                0x08002ff0                        PROVIDE (__fini_array_end = .)
+                0x08002ff0                        . = ALIGN (0x4)
+                0x08002ff0                        _sidata = LOADADDR (.data)
+
+.rel.dyn        0x08002ff0        0x0
+ .rel.iplt      0x08002ff0        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+dp/hard/crtbegin.o
+
+.data           0x24000000      0x558 load address 0x08002ff0
+                0x24000000                        . = ALIGN (0x4)
+                0x24000000                        _sdata = .
+ *(.data)
+ .data          0x24000000        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+dp/hard/crti.o
+ .data          0x24000000        0x4 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+dp/hard/crtbegin.o
+                0x24000000                __dso_handle
+ .data          0x24000004        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard/crt0.o
+ .data          0x24000004        0x0 C:\Users\rnabo\AppData\Local\Temp\ccqHtngl.o
+ .data          0x24000004        0x0 C:\Users\rnabo\AppData\Local\Temp\ccPTVWE1.o
+ .data          0x24000004        0x0 C:\Users\rnabo\AppData\Local\Temp\ccmu40WQ.o
+ .data          0x24000004        0x0 C:\Users\rnabo\AppData\Local\Temp\cc7TZyxJ.o
+ .data          0x24000004        0x0 C:\Users\rnabo\AppData\Local\Temp\cccUs5LJ.o
+ .data          0x24000004        0x0 C:\Users\rnabo\AppData\Local\Temp\ccXxNyRR.o
+ .data          0x24000004        0x0 C:\Users\rnabo\AppData\Local\Temp\cc3tODEV.o
+ .data          0x24000004        0x0 C:\Users\rnabo\AppData\Local\Temp\ccFifWS6.o
+ .data          0x24000004        0x0 C:\Users\rnabo\AppData\Local\Temp\ccRxsfsm.o
+ .data          0x24000004        0x0 C:\Users\rnabo\AppData\Local\Temp\cc9DnY7K.o
+ .data          0x24000004        0x0 C:\Users\rnabo\AppData\Local\Temp\cc9ubNLg.o
+ .data          0x24000004        0x0 C:\Users\rnabo\AppData\Local\Temp\ccRIBT4V.o
+ .data          0x24000004        0x0 C:\Users\rnabo\AppData\Local\Temp\ccNFxAHF.o
+ .data          0x24000004        0x0 C:\Users\rnabo\AppData\Local\Temp\cc9V2jpt.o
+ .data          0x24000004        0x0 C:\Users\rnabo\AppData\Local\Temp\ccd3LgKp.o
+ .data          0x24000004        0x0 C:\Users\rnabo\AppData\Local\Temp\ccX99bNp.o
+ .data          0x24000004        0x0 C:\Users\rnabo\AppData\Local\Temp\cc79VgIx.o
+ .data          0x24000004        0x0 C:\Users\rnabo\AppData\Local\Temp\ccEbLPYB.o
+ .data          0x24000004        0x8 C:\Users\rnabo\AppData\Local\Temp\cc51FzuO.o
+                0x24000004                SystemD2Clock
+                0x24000008                SystemCoreClock
+ .data          0x2400000c        0x0 C:\Users\rnabo\AppData\Local\Temp\cc4DQJD4.o
+ .data          0x2400000c        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+dp/hard\libgcc.a(_aeabi_ldivmod.o)
+ .data          0x2400000c        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+dp/hard\libgcc.a(_udivmoddi4.o)
+ .data          0x2400000c        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+dp/hard\libgcc.a(_dvmd_tls.o)
+ .data          0x2400000c        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-exit.o)
+ .data          0x2400000c        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-findfp.o)
+ .data          0x2400000c        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-fwalk.o)
+ .data          0x2400000c        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-stdio.o)
+ .data          0x2400000c        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-memset.o)
+ .data          0x2400000c        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-closer.o)
+ .data          0x2400000c        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-reent.o)
+ .data          0x2400000c        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-impure.o)
+ .data          0x2400000c        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-lseekr.o)
+ .data          0x2400000c        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-readr.o)
+ .data          0x2400000c        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-writer.o)
+ .data          0x2400000c        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-init.o)
+ .data          0x2400000c        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-lock.o)
+ .data          0x2400000c        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-__call_atexit.o)
+ .data          0x2400000c        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-atexit.o)
+ .data          0x2400000c        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-freer.o)
+ .data          0x2400000c        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-mallocr.o)
+ .data          0x2400000c        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-mlock.o)
+ .data          0x2400000c        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-fclose.o)
+ .data          0x2400000c        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-fflush.o)
+ .data          0x2400000c        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-sbrkr.o)
+ .data          0x2400000c        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-fini.o)
+ .data          0x2400000c        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-sysconf.o)
+ .data          0x2400000c        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-__atexit.o)
+ .data          0x2400000c        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-errno.o)
+ .data          0x2400000c        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libnosys.a(close.o)
+ .data          0x2400000c        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libnosys.a(lseek.o)
+ .data          0x2400000c        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libnosys.a(read.o)
+ .data          0x2400000c        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libnosys.a(sbrk.o)
+ .data          0x2400000c        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libnosys.a(write.o)
+ .data          0x2400000c        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libnosys.a(_exit.o)
+ .data          0x2400000c        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+dp/hard/crtend.o
+ .data          0x2400000c        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+dp/hard/crtn.o
+ *(.data*)
+ .data.__sglue  0x2400000c        0xc C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-findfp.o)
+                0x2400000c                __sglue
+ .data._impure_ptr
+                0x24000018        0x4 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-impure.o)
+                0x24000018                _impure_ptr
+ *fill*         0x2400001c        0x4 
+ .data._impure_data
+                0x24000020      0x120 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-impure.o)
+                0x24000020                _impure_data
+ .data.__atexit_recursive_mutex
+                0x24000140        0x4 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-__call_atexit.o)
+                0x24000140                __atexit_recursive_mutex
+ .data.__malloc_sbrk_base
+                0x24000144        0x4 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-mallocr.o)
+                0x24000144                __malloc_sbrk_base
+ .data.__malloc_trim_threshold
+                0x24000148        0x4 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-mallocr.o)
+                0x24000148                __malloc_trim_threshold
+ *fill*         0x2400014c        0x4 
+ .data.__malloc_av_
+                0x24000150      0x408 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-mallocr.o)
+                0x24000150                __malloc_av_
+ *(.RamFunc)
+ *(.RamFunc*)
+                0x24000558                        . = ALIGN (0x4)
+                0x24000558                        _edata = .
+
+.igot.plt       0x24000558        0x0 load address 0x08003548
+ .igot.plt      0x24000558        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+dp/hard/crtbegin.o
+                0x24000558                        . = ALIGN (0x4)
+
+.bss            0x24000558      0x480 load address 0x08003548
+                0x24000558                        _sbss = .
+                0x24000558                        __bss_start__ = _sbss
+ *(.bss)
+ .bss           0x24000558        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+dp/hard/crti.o
+ .bss           0x24000558       0x1c C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+dp/hard/crtbegin.o
+ .bss           0x24000574        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard/crt0.o
+ .bss           0x24000574        0x0 C:\Users\rnabo\AppData\Local\Temp\ccqHtngl.o
+ .bss           0x24000574        0x0 C:\Users\rnabo\AppData\Local\Temp\ccPTVWE1.o
+ .bss           0x24000574        0x0 C:\Users\rnabo\AppData\Local\Temp\ccmu40WQ.o
+ .bss           0x24000574        0x0 C:\Users\rnabo\AppData\Local\Temp\cc7TZyxJ.o
+ .bss           0x24000574        0x0 C:\Users\rnabo\AppData\Local\Temp\cccUs5LJ.o
+ .bss           0x24000574        0x0 C:\Users\rnabo\AppData\Local\Temp\ccXxNyRR.o
+ .bss           0x24000574        0x0 C:\Users\rnabo\AppData\Local\Temp\cc3tODEV.o
+ .bss           0x24000574        0x0 C:\Users\rnabo\AppData\Local\Temp\ccFifWS6.o
+ .bss           0x24000574        0x0 C:\Users\rnabo\AppData\Local\Temp\ccRxsfsm.o
+ .bss           0x24000574       0x84 C:\Users\rnabo\AppData\Local\Temp\cc9DnY7K.o
+ .bss           0x240005f8        0x0 C:\Users\rnabo\AppData\Local\Temp\cc9ubNLg.o
+ .bss           0x240005f8       0xb4 C:\Users\rnabo\AppData\Local\Temp\ccRIBT4V.o
+ .bss           0x240006ac        0x0 C:\Users\rnabo\AppData\Local\Temp\ccNFxAHF.o
+ .bss           0x240006ac        0x0 C:\Users\rnabo\AppData\Local\Temp\cc9V2jpt.o
+ .bss           0x240006ac        0x0 C:\Users\rnabo\AppData\Local\Temp\ccd3LgKp.o
+ .bss           0x240006ac        0x0 C:\Users\rnabo\AppData\Local\Temp\ccX99bNp.o
+ .bss           0x240006ac        0x0 C:\Users\rnabo\AppData\Local\Temp\cc79VgIx.o
+ .bss           0x240006ac        0x0 C:\Users\rnabo\AppData\Local\Temp\ccEbLPYB.o
+ .bss           0x240006ac        0x0 C:\Users\rnabo\AppData\Local\Temp\cc51FzuO.o
+ .bss           0x240006ac        0x0 C:\Users\rnabo\AppData\Local\Temp\cc4DQJD4.o
+ .bss           0x240006ac        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+dp/hard\libgcc.a(_aeabi_ldivmod.o)
+ .bss           0x240006ac        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+dp/hard\libgcc.a(_udivmoddi4.o)
+ .bss           0x240006ac        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+dp/hard\libgcc.a(_dvmd_tls.o)
+ .bss           0x240006ac        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-exit.o)
+ .bss           0x240006ac        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-findfp.o)
+ .bss           0x240006ac        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-fwalk.o)
+ .bss           0x240006ac        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-stdio.o)
+ .bss           0x240006ac        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-memset.o)
+ .bss           0x240006ac        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-closer.o)
+ .bss           0x240006ac        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-reent.o)
+ .bss           0x240006ac        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-impure.o)
+ .bss           0x240006ac        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-lseekr.o)
+ .bss           0x240006ac        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-readr.o)
+ .bss           0x240006ac        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-writer.o)
+ .bss           0x240006ac        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-init.o)
+ .bss           0x240006ac        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-lock.o)
+ .bss           0x240006ac        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-__call_atexit.o)
+ .bss           0x240006ac        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-atexit.o)
+ .bss           0x240006ac        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-freer.o)
+ .bss           0x240006ac        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-mallocr.o)
+ .bss           0x240006ac        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-mlock.o)
+ .bss           0x240006ac        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-fclose.o)
+ .bss           0x240006ac        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-fflush.o)
+ .bss           0x240006ac        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-sbrkr.o)
+ .bss           0x240006ac        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-fini.o)
+ .bss           0x240006ac        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-sysconf.o)
+ .bss           0x240006ac        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-__atexit.o)
+ .bss           0x240006ac        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-errno.o)
+ .bss           0x240006ac        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libnosys.a(close.o)
+ .bss           0x240006ac        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libnosys.a(lseek.o)
+ .bss           0x240006ac        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libnosys.a(read.o)
+ .bss           0x240006ac        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libnosys.a(sbrk.o)
+ .bss           0x240006ac        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libnosys.a(write.o)
+ .bss           0x240006ac        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libnosys.a(_exit.o)
+ .bss           0x240006ac        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+dp/hard/crtend.o
+ .bss           0x240006ac        0x0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+dp/hard/crtn.o
+ *(.bss*)
+ .bss.__sf      0x240006ac      0x138 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-findfp.o)
+                0x240006ac                __sf
+ .bss.__stdio_exit_handler
+                0x240007e4        0x4 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-findfp.o)
+                0x240007e4                __stdio_exit_handler
+ .bss.errno     0x240007e8        0x4 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-reent.o)
+                0x240007e8                errno
+ .bss.__lock___arc4random_mutex
+                0x240007ec        0x1 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-lock.o)
+                0x240007ec                __lock___arc4random_mutex
+ *fill*         0x240007ed        0x3 
+ .bss.__lock___dd_hash_mutex
+                0x240007f0        0x1 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-lock.o)
+                0x240007f0                __lock___dd_hash_mutex
+ *fill*         0x240007f1        0x3 
+ .bss.__lock___tz_mutex
+                0x240007f4        0x1 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-lock.o)
+                0x240007f4                __lock___tz_mutex
+ *fill*         0x240007f5        0x3 
+ .bss.__lock___env_recursive_mutex
+                0x240007f8        0x1 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-lock.o)
+                0x240007f8                __lock___env_recursive_mutex
+ *fill*         0x240007f9        0x3 
+ .bss.__lock___malloc_recursive_mutex
+                0x240007fc        0x1 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-lock.o)
+                0x240007fc                __lock___malloc_recursive_mutex
+ *fill*         0x240007fd        0x3 
+ .bss.__lock___at_quick_exit_mutex
+                0x24000800        0x1 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-lock.o)
+                0x24000800                __lock___at_quick_exit_mutex
+ *fill*         0x24000801        0x3 
+ .bss.__lock___atexit_recursive_mutex
+                0x24000804        0x1 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-lock.o)
+                0x24000804                __lock___atexit_recursive_mutex
+ *fill*         0x24000805        0x3 
+ .bss.__lock___sfp_recursive_mutex
+                0x24000808        0x1 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-lock.o)
+                0x24000808                __lock___sfp_recursive_mutex
+ *fill*         0x24000809        0x3 
+ .bss.__atexit  0x2400080c        0x4 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-__call_atexit.o)
+                0x2400080c                __atexit
+ .bss.__malloc_current_mallinfo
+                0x24000810       0x28 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-mallocr.o)
+                0x24000810                __malloc_current_mallinfo
+ .bss.__malloc_max_total_mem
+                0x24000838        0x4 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-mallocr.o)
+                0x24000838                __malloc_max_total_mem
+ .bss.__malloc_max_sbrked_mem
+                0x2400083c        0x4 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-mallocr.o)
+                0x2400083c                __malloc_max_sbrked_mem
+ .bss.__malloc_top_pad
+                0x24000840        0x4 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-mallocr.o)
+                0x24000840                __malloc_top_pad
+ .bss.__atexit0
+                0x24000844      0x190 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-__atexit.o)
+                0x24000844                __atexit0
+ .bss.heap_end.0
+                0x240009d4        0x4 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libnosys.a(sbrk.o)
+ *(COMMON)
+                0x240009d8                        . = ALIGN (0x4)
+                0x240009d8                        _ebss = .
+                0x240009d8                        __bss_end__ = _ebss
+
+._user_heap_stack
+                0x240009d8      0x600 load address 0x08003548
+                0x240009d8                        . = ALIGN (0x8)
+                0x240009d8                        PROVIDE (end = .)
+                [!provide]                        PROVIDE (_end = .)
+                0x24000bd8                        . = (. + _Min_Heap_Size)
+ *fill*         0x240009d8      0x200 
+                0x24000fd8                        . = (. + _Min_Stack_Size)
+ *fill*         0x24000bd8      0x400 
+                0x24000fd8                        . = ALIGN (0x8)
+
+/DISCARD/
+ libc.a(*)
+ libm.a(*)
+ libgcc.a(*)
+
+.ARM.attributes
+                0x00000000       0x2e
+ *(.ARM.attributes)
+ .ARM.attributes
+                0x00000000       0x20 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+dp/hard/crti.o
+ .ARM.attributes
+                0x00000020       0x32 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+dp/hard/crtbegin.o
+ .ARM.attributes
+                0x00000052       0x1e C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard/crt0.o
+ .ARM.attributes
+                0x00000070       0x32 C:\Users\rnabo\AppData\Local\Temp\ccqHtngl.o
+ .ARM.attributes
+                0x000000a2       0x32 C:\Users\rnabo\AppData\Local\Temp\ccPTVWE1.o
+ .ARM.attributes
+                0x000000d4       0x32 C:\Users\rnabo\AppData\Local\Temp\ccmu40WQ.o
+ .ARM.attributes
+                0x00000106       0x32 C:\Users\rnabo\AppData\Local\Temp\cc7TZyxJ.o
+ .ARM.attributes
+                0x00000138       0x32 C:\Users\rnabo\AppData\Local\Temp\cccUs5LJ.o
+ .ARM.attributes
+                0x0000016a       0x32 C:\Users\rnabo\AppData\Local\Temp\ccXxNyRR.o
+ .ARM.attributes
+                0x0000019c       0x32 C:\Users\rnabo\AppData\Local\Temp\cc3tODEV.o
+ .ARM.attributes
+                0x000001ce       0x32 C:\Users\rnabo\AppData\Local\Temp\ccFifWS6.o
+ .ARM.attributes
+                0x00000200       0x32 C:\Users\rnabo\AppData\Local\Temp\ccRxsfsm.o
+ .ARM.attributes
+                0x00000232       0x32 C:\Users\rnabo\AppData\Local\Temp\cc9DnY7K.o
+ .ARM.attributes
+                0x00000264       0x32 C:\Users\rnabo\AppData\Local\Temp\cc9ubNLg.o
+ .ARM.attributes
+                0x00000296       0x32 C:\Users\rnabo\AppData\Local\Temp\ccRIBT4V.o
+ .ARM.attributes
+                0x000002c8       0x32 C:\Users\rnabo\AppData\Local\Temp\ccNFxAHF.o
+ .ARM.attributes
+                0x000002fa       0x32 C:\Users\rnabo\AppData\Local\Temp\cc9V2jpt.o
+ .ARM.attributes
+                0x0000032c       0x32 C:\Users\rnabo\AppData\Local\Temp\ccd3LgKp.o
+ .ARM.attributes
+                0x0000035e       0x32 C:\Users\rnabo\AppData\Local\Temp\ccX99bNp.o
+ .ARM.attributes
+                0x00000390       0x32 C:\Users\rnabo\AppData\Local\Temp\cc79VgIx.o
+ .ARM.attributes
+                0x000003c2       0x32 C:\Users\rnabo\AppData\Local\Temp\ccEbLPYB.o
+ .ARM.attributes
+                0x000003f4       0x32 C:\Users\rnabo\AppData\Local\Temp\cc51FzuO.o
+ .ARM.attributes
+                0x00000426       0x21 C:\Users\rnabo\AppData\Local\Temp\cc4DQJD4.o
+ .ARM.attributes
+                0x00000447       0x20 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+dp/hard\libgcc.a(_aeabi_ldivmod.o)
+ .ARM.attributes
+                0x00000467       0x32 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+dp/hard\libgcc.a(_udivmoddi4.o)
+ .ARM.attributes
+                0x00000499       0x20 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+dp/hard\libgcc.a(_dvmd_tls.o)
+ .ARM.attributes
+                0x000004b9       0x32 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-exit.o)
+ .ARM.attributes
+                0x000004eb       0x32 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-findfp.o)
+ .ARM.attributes
+                0x0000051d       0x32 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-fwalk.o)
+ .ARM.attributes
+                0x0000054f       0x32 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-stdio.o)
+ .ARM.attributes
+                0x00000581       0x32 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-memset.o)
+ .ARM.attributes
+                0x000005b3       0x32 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-closer.o)
+ .ARM.attributes
+                0x000005e5       0x32 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-reent.o)
+ .ARM.attributes
+                0x00000617       0x32 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-impure.o)
+ .ARM.attributes
+                0x00000649       0x32 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-lseekr.o)
+ .ARM.attributes
+                0x0000067b       0x32 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-readr.o)
+ .ARM.attributes
+                0x000006ad       0x32 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-writer.o)
+ .ARM.attributes
+                0x000006df       0x32 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-init.o)
+ .ARM.attributes
+                0x00000711       0x32 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-lock.o)
+ .ARM.attributes
+                0x00000743       0x32 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-__call_atexit.o)
+ .ARM.attributes
+                0x00000775       0x32 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-atexit.o)
+ .ARM.attributes
+                0x000007a7       0x32 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-freer.o)
+ .ARM.attributes
+                0x000007d9       0x32 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-mallocr.o)
+ .ARM.attributes
+                0x0000080b       0x32 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-mlock.o)
+ .ARM.attributes
+                0x0000083d       0x32 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-fclose.o)
+ .ARM.attributes
+                0x0000086f       0x32 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-fflush.o)
+ .ARM.attributes
+                0x000008a1       0x32 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-sbrkr.o)
+ .ARM.attributes
+                0x000008d3       0x32 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-fini.o)
+ .ARM.attributes
+                0x00000905       0x32 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-sysconf.o)
+ .ARM.attributes
+                0x00000937       0x32 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-__atexit.o)
+ .ARM.attributes
+                0x00000969       0x32 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-errno.o)
+ .ARM.attributes
+                0x0000099b       0x32 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libnosys.a(close.o)
+ .ARM.attributes
+                0x000009cd       0x32 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libnosys.a(lseek.o)
+ .ARM.attributes
+                0x000009ff       0x32 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libnosys.a(read.o)
+ .ARM.attributes
+                0x00000a31       0x32 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libnosys.a(sbrk.o)
+ .ARM.attributes
+                0x00000a63       0x32 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libnosys.a(write.o)
+ .ARM.attributes
+                0x00000a95       0x32 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libnosys.a(_exit.o)
+ .ARM.attributes
+                0x00000ac7       0x32 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+dp/hard/crtend.o
+ .ARM.attributes
+                0x00000af9       0x20 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+dp/hard/crtn.o
+OUTPUT(build-target/15_rotary_encoder.elf elf32-littlearm)
+LOAD linker stubs
+LOAD C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libc.a
+LOAD C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libm.a
+LOAD C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+dp/hard\libgcc.a
+
+.debug_info     0x00000000     0xea1c
+ .debug_info    0x00000000      0x2d5 C:\Users\rnabo\AppData\Local\Temp\ccqHtngl.o
+ .debug_info    0x000002d5      0x4ea C:\Users\rnabo\AppData\Local\Temp\ccPTVWE1.o
+ .debug_info    0x000007bf      0x262 C:\Users\rnabo\AppData\Local\Temp\ccmu40WQ.o
+ .debug_info    0x00000a21      0x32f C:\Users\rnabo\AppData\Local\Temp\cc7TZyxJ.o
+ .debug_info    0x00000d50      0x32a C:\Users\rnabo\AppData\Local\Temp\cccUs5LJ.o
+ .debug_info    0x0000107a      0x76d C:\Users\rnabo\AppData\Local\Temp\ccXxNyRR.o
+ .debug_info    0x000017e7      0x347 C:\Users\rnabo\AppData\Local\Temp\cc3tODEV.o
+ .debug_info    0x00001b2e      0x505 C:\Users\rnabo\AppData\Local\Temp\ccFifWS6.o
+ .debug_info    0x00002033      0x2d7 C:\Users\rnabo\AppData\Local\Temp\ccRxsfsm.o
+ .debug_info    0x0000230a      0x602 C:\Users\rnabo\AppData\Local\Temp\cc9DnY7K.o
+ .debug_info    0x0000290c      0x38b C:\Users\rnabo\AppData\Local\Temp\cc9ubNLg.o
+ .debug_info    0x00002c97      0x5b4 C:\Users\rnabo\AppData\Local\Temp\ccRIBT4V.o
+ .debug_info    0x0000324b      0x151 C:\Users\rnabo\AppData\Local\Temp\ccNFxAHF.o
+ .debug_info    0x0000339c      0x135 C:\Users\rnabo\AppData\Local\Temp\cc9V2jpt.o
+ .debug_info    0x000034d1      0x18d C:\Users\rnabo\AppData\Local\Temp\ccd3LgKp.o
+ .debug_info    0x0000365e      0x103 C:\Users\rnabo\AppData\Local\Temp\ccX99bNp.o
+ .debug_info    0x00003761      0x198 C:\Users\rnabo\AppData\Local\Temp\cc79VgIx.o
+ .debug_info    0x000038f9      0x18a C:\Users\rnabo\AppData\Local\Temp\ccEbLPYB.o
+ .debug_info    0x00003a83      0xdec C:\Users\rnabo\AppData\Local\Temp\cc51FzuO.o
+ .debug_info    0x0000486f       0x30 C:\Users\rnabo\AppData\Local\Temp\cc4DQJD4.o
+ .debug_info    0x0000489f      0x10a C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-exit.o)
+ .debug_info    0x000049a9     0x10e0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-findfp.o)
+ .debug_info    0x00005a89      0x7ee C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-fwalk.o)
+ .debug_info    0x00006277      0xaa8 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-stdio.o)
+ .debug_info    0x00006d1f      0x135 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-memset.o)
+ .debug_info    0x00006e54      0x77b C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-closer.o)
+ .debug_info    0x000075cf      0x83b C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-reent.o)
+ .debug_info    0x00007e0a      0x733 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-impure.o)
+ .debug_info    0x0000853d      0x7c6 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-lseekr.o)
+ .debug_info    0x00008d03      0x7dd C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-readr.o)
+ .debug_info    0x000094e0      0x7e3 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-writer.o)
+ .debug_info    0x00009cc3      0x10b C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-init.o)
+ .debug_info    0x00009dce      0x218 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-lock.o)
+ .debug_info    0x00009fe6      0x2dd C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-__call_atexit.o)
+ .debug_info    0x0000a2c3      0x11e C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-atexit.o)
+ .debug_info    0x0000a3e1      0xb5f C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-freer.o)
+ .debug_info    0x0000af40      0xce1 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-mallocr.o)
+ .debug_info    0x0000bc21      0x789 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-mlock.o)
+ .debug_info    0x0000c3aa      0x8eb C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-fclose.o)
+ .debug_info    0x0000cc95      0xab7 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-fflush.o)
+ .debug_info    0x0000d74c      0x7a0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-sbrkr.o)
+ .debug_info    0x0000deec       0xf7 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-fini.o)
+ .debug_info    0x0000dfe3       0xc1 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-sysconf.o)
+ .debug_info    0x0000e0a4      0x25f C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-__atexit.o)
+ .debug_info    0x0000e303      0x719 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-errno.o)
+
+.debug_abbrev   0x00000000     0x45bd
+ .debug_abbrev  0x00000000       0xf8 C:\Users\rnabo\AppData\Local\Temp\ccqHtngl.o
+ .debug_abbrev  0x000000f8      0x190 C:\Users\rnabo\AppData\Local\Temp\ccPTVWE1.o
+ .debug_abbrev  0x00000288      0x138 C:\Users\rnabo\AppData\Local\Temp\ccmu40WQ.o
+ .debug_abbrev  0x000003c0      0x15d C:\Users\rnabo\AppData\Local\Temp\cc7TZyxJ.o
+ .debug_abbrev  0x0000051d      0x1af C:\Users\rnabo\AppData\Local\Temp\cccUs5LJ.o
+ .debug_abbrev  0x000006cc      0x134 C:\Users\rnabo\AppData\Local\Temp\ccXxNyRR.o
+ .debug_abbrev  0x00000800      0x18f C:\Users\rnabo\AppData\Local\Temp\cc3tODEV.o
+ .debug_abbrev  0x0000098f      0x129 C:\Users\rnabo\AppData\Local\Temp\ccFifWS6.o
+ .debug_abbrev  0x00000ab8       0xf3 C:\Users\rnabo\AppData\Local\Temp\ccRxsfsm.o
+ .debug_abbrev  0x00000bab      0x21d C:\Users\rnabo\AppData\Local\Temp\cc9DnY7K.o
+ .debug_abbrev  0x00000dc8      0x11f C:\Users\rnabo\AppData\Local\Temp\cc9ubNLg.o
+ .debug_abbrev  0x00000ee7      0x1e0 C:\Users\rnabo\AppData\Local\Temp\ccRIBT4V.o
+ .debug_abbrev  0x000010c7       0xec C:\Users\rnabo\AppData\Local\Temp\ccNFxAHF.o
+ .debug_abbrev  0x000011b3       0xea C:\Users\rnabo\AppData\Local\Temp\cc9V2jpt.o
+ .debug_abbrev  0x0000129d      0x102 C:\Users\rnabo\AppData\Local\Temp\ccd3LgKp.o
+ .debug_abbrev  0x0000139f       0x9f C:\Users\rnabo\AppData\Local\Temp\ccX99bNp.o
+ .debug_abbrev  0x0000143e       0xef C:\Users\rnabo\AppData\Local\Temp\cc79VgIx.o
+ .debug_abbrev  0x0000152d       0xf9 C:\Users\rnabo\AppData\Local\Temp\ccEbLPYB.o
+ .debug_abbrev  0x00001626      0x169 C:\Users\rnabo\AppData\Local\Temp\cc51FzuO.o
+ .debug_abbrev  0x0000178f       0x24 C:\Users\rnabo\AppData\Local\Temp\cc4DQJD4.o
+ .debug_abbrev  0x000017b3       0xd5 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-exit.o)
+ .debug_abbrev  0x00001888      0x484 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-findfp.o)
+ .debug_abbrev  0x00001d0c      0x1d9 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-fwalk.o)
+ .debug_abbrev  0x00001ee5      0x260 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-stdio.o)
+ .debug_abbrev  0x00002145       0xb7 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-memset.o)
+ .debug_abbrev  0x000021fc      0x1ec C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-closer.o)
+ .debug_abbrev  0x000023e8      0x22a C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-reent.o)
+ .debug_abbrev  0x00002612      0x185 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-impure.o)
+ .debug_abbrev  0x00002797      0x200 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-lseekr.o)
+ .debug_abbrev  0x00002997      0x1ec C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-readr.o)
+ .debug_abbrev  0x00002b83      0x1f1 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-writer.o)
+ .debug_abbrev  0x00002d74       0xc9 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-init.o)
+ .debug_abbrev  0x00002e3d      0x115 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-lock.o)
+ .debug_abbrev  0x00002f52      0x20c C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-__call_atexit.o)
+ .debug_abbrev  0x0000315e       0xc1 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-atexit.o)
+ .debug_abbrev  0x0000321f      0x27f C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-freer.o)
+ .debug_abbrev  0x0000349e      0x2d7 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-mallocr.o)
+ .debug_abbrev  0x00003775      0x1fb C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-mlock.o)
+ .debug_abbrev  0x00003970      0x2a2 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-fclose.o)
+ .debug_abbrev  0x00003c12      0x326 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-fflush.o)
+ .debug_abbrev  0x00003f38      0x216 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-sbrkr.o)
+ .debug_abbrev  0x0000414e       0xcc C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-fini.o)
+ .debug_abbrev  0x0000421a       0x80 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-sysconf.o)
+ .debug_abbrev  0x0000429a      0x189 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-__atexit.o)
+ .debug_abbrev  0x00004423      0x19a C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-errno.o)
+
+.debug_aranges  0x00000000      0x688
+ .debug_aranges
+                0x00000000       0x20 C:\Users\rnabo\AppData\Local\Temp\ccqHtngl.o
+ .debug_aranges
+                0x00000020       0x20 C:\Users\rnabo\AppData\Local\Temp\ccPTVWE1.o
+ .debug_aranges
+                0x00000040       0x20 C:\Users\rnabo\AppData\Local\Temp\ccmu40WQ.o
+ .debug_aranges
+                0x00000060       0x20 C:\Users\rnabo\AppData\Local\Temp\cc7TZyxJ.o
+ .debug_aranges
+                0x00000080       0x20 C:\Users\rnabo\AppData\Local\Temp\cccUs5LJ.o
+ .debug_aranges
+                0x000000a0       0x20 C:\Users\rnabo\AppData\Local\Temp\ccXxNyRR.o
+ .debug_aranges
+                0x000000c0       0x20 C:\Users\rnabo\AppData\Local\Temp\cc3tODEV.o
+ .debug_aranges
+                0x000000e0       0x20 C:\Users\rnabo\AppData\Local\Temp\ccFifWS6.o
+ .debug_aranges
+                0x00000100       0x20 C:\Users\rnabo\AppData\Local\Temp\ccRxsfsm.o
+ .debug_aranges
+                0x00000120       0x20 C:\Users\rnabo\AppData\Local\Temp\cc9DnY7K.o
+ .debug_aranges
+                0x00000140       0x20 C:\Users\rnabo\AppData\Local\Temp\cc9ubNLg.o
+ .debug_aranges
+                0x00000160       0x20 C:\Users\rnabo\AppData\Local\Temp\ccRIBT4V.o
+ .debug_aranges
+                0x00000180       0x20 C:\Users\rnabo\AppData\Local\Temp\ccNFxAHF.o
+ .debug_aranges
+                0x000001a0       0x20 C:\Users\rnabo\AppData\Local\Temp\cc9V2jpt.o
+ .debug_aranges
+                0x000001c0       0x20 C:\Users\rnabo\AppData\Local\Temp\ccd3LgKp.o
+ .debug_aranges
+                0x000001e0       0x20 C:\Users\rnabo\AppData\Local\Temp\ccX99bNp.o
+ .debug_aranges
+                0x00000200       0x20 C:\Users\rnabo\AppData\Local\Temp\cc79VgIx.o
+ .debug_aranges
+                0x00000220       0x20 C:\Users\rnabo\AppData\Local\Temp\ccEbLPYB.o
+ .debug_aranges
+                0x00000240       0x20 C:\Users\rnabo\AppData\Local\Temp\cc51FzuO.o
+ .debug_aranges
+                0x00000260       0x28 C:\Users\rnabo\AppData\Local\Temp\cc4DQJD4.o
+ .debug_aranges
+                0x00000288       0x20 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-exit.o)
+ .debug_aranges
+                0x000002a8       0x70 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-findfp.o)
+ .debug_aranges
+                0x00000318       0x20 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-fwalk.o)
+ .debug_aranges
+                0x00000338       0x40 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-stdio.o)
+ .debug_aranges
+                0x00000378       0x20 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-memset.o)
+ .debug_aranges
+                0x00000398       0x20 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-closer.o)
+ .debug_aranges
+                0x000003b8       0x20 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-reent.o)
+ .debug_aranges
+                0x000003d8       0x18 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-impure.o)
+ .debug_aranges
+                0x000003f0       0x20 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-lseekr.o)
+ .debug_aranges
+                0x00000410       0x20 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-readr.o)
+ .debug_aranges
+                0x00000430       0x20 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-writer.o)
+ .debug_aranges
+                0x00000450       0x20 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-init.o)
+ .debug_aranges
+                0x00000470       0x68 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-lock.o)
+ .debug_aranges
+                0x000004d8       0x28 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-__call_atexit.o)
+ .debug_aranges
+                0x00000500       0x20 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-atexit.o)
+ .debug_aranges
+                0x00000520       0x28 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-freer.o)
+ .debug_aranges
+                0x00000548       0x20 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-mallocr.o)
+ .debug_aranges
+                0x00000568       0x28 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-mlock.o)
+ .debug_aranges
+                0x00000590       0x28 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-fclose.o)
+ .debug_aranges
+                0x000005b8       0x30 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-fflush.o)
+ .debug_aranges
+                0x000005e8       0x20 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-sbrkr.o)
+ .debug_aranges
+                0x00000608       0x20 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-fini.o)
+ .debug_aranges
+                0x00000628       0x20 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-sysconf.o)
+ .debug_aranges
+                0x00000648       0x20 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-__atexit.o)
+ .debug_aranges
+                0x00000668       0x20 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-errno.o)
+
+.debug_line     0x00000000     0x7bd5
+ .debug_line    0x00000000      0x1d5 C:\Users\rnabo\AppData\Local\Temp\ccqHtngl.o
+ .debug_line    0x000001d5      0x283 C:\Users\rnabo\AppData\Local\Temp\ccPTVWE1.o
+ .debug_line    0x00000458      0x2a7 C:\Users\rnabo\AppData\Local\Temp\ccmu40WQ.o
+ .debug_line    0x000006ff      0x282 C:\Users\rnabo\AppData\Local\Temp\cc7TZyxJ.o
+ .debug_line    0x00000981      0x28d C:\Users\rnabo\AppData\Local\Temp\cccUs5LJ.o
+ .debug_line    0x00000c0e      0x401 C:\Users\rnabo\AppData\Local\Temp\ccXxNyRR.o
+ .debug_line    0x0000100f      0x302 C:\Users\rnabo\AppData\Local\Temp\cc3tODEV.o
+ .debug_line    0x00001311      0x42b C:\Users\rnabo\AppData\Local\Temp\ccFifWS6.o
+ .debug_line    0x0000173c      0x22f C:\Users\rnabo\AppData\Local\Temp\ccRxsfsm.o
+ .debug_line    0x0000196b      0x4f9 C:\Users\rnabo\AppData\Local\Temp\cc9DnY7K.o
+ .debug_line    0x00001e64      0x2b8 C:\Users\rnabo\AppData\Local\Temp\cc9ubNLg.o
+ .debug_line    0x0000211c      0x559 C:\Users\rnabo\AppData\Local\Temp\ccRIBT4V.o
+ .debug_line    0x00002675      0x1ca C:\Users\rnabo\AppData\Local\Temp\ccNFxAHF.o
+ .debug_line    0x0000283f      0x1cc C:\Users\rnabo\AppData\Local\Temp\cc9V2jpt.o
+ .debug_line    0x00002a0b      0x1f6 C:\Users\rnabo\AppData\Local\Temp\ccd3LgKp.o
+ .debug_line    0x00002c01      0x1b4 C:\Users\rnabo\AppData\Local\Temp\ccX99bNp.o
+ .debug_line    0x00002db5      0x1b3 C:\Users\rnabo\AppData\Local\Temp\cc79VgIx.o
+ .debug_line    0x00002f68      0x213 C:\Users\rnabo\AppData\Local\Temp\ccEbLPYB.o
+ .debug_line    0x0000317b      0x523 C:\Users\rnabo\AppData\Local\Temp\cc51FzuO.o
+ .debug_line    0x0000369e       0x7b C:\Users\rnabo\AppData\Local\Temp\cc4DQJD4.o
+ .debug_line    0x00003719      0x18b C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-exit.o)
+ .debug_line    0x000038a4      0x72f C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-findfp.o)
+ .debug_line    0x00003fd3      0x260 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-fwalk.o)
+ .debug_line    0x00004233      0x2e2 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-stdio.o)
+ .debug_line    0x00004515      0x223 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-memset.o)
+ .debug_line    0x00004738      0x222 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-closer.o)
+ .debug_line    0x0000495a      0x27b C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-reent.o)
+ .debug_line    0x00004bd5      0x163 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-impure.o)
+ .debug_line    0x00004d38      0x228 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-lseekr.o)
+ .debug_line    0x00004f60      0x227 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-readr.o)
+ .debug_line    0x00005187      0x228 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-writer.o)
+ .debug_line    0x000053af      0x187 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-init.o)
+ .debug_line    0x00005536      0x19b C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-lock.o)
+ .debug_line    0x000056d1      0x2dc C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-__call_atexit.o)
+ .debug_line    0x000059ad      0x102 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-atexit.o)
+ .debug_line    0x00005aaf      0x5bf C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-freer.o)
+ .debug_line    0x0000606e      0x972 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-mallocr.o)
+ .debug_line    0x000069e0      0x1ed C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-mlock.o)
+ .debug_line    0x00006bcd      0x318 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-fclose.o)
+ .debug_line    0x00006ee5      0x532 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-fflush.o)
+ .debug_line    0x00007417      0x222 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-sbrkr.o)
+ .debug_line    0x00007639      0x13b C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-fini.o)
+ .debug_line    0x00007774      0x125 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-sysconf.o)
+ .debug_line    0x00007899      0x1b4 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-__atexit.o)
+ .debug_line    0x00007a4d      0x188 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-errno.o)
+
+.debug_str      0x00000000     0x2dc7
+ .debug_str     0x00000000     0x2dc7 C:\Users\rnabo\AppData\Local\Temp\ccqHtngl.o
+                                0x303 (size before relaxing)
+ .debug_str     0x00002dc7      0x422 C:\Users\rnabo\AppData\Local\Temp\ccPTVWE1.o
+ .debug_str     0x00002dc7      0x2bd C:\Users\rnabo\AppData\Local\Temp\ccmu40WQ.o
+ .debug_str     0x00002dc7      0x386 C:\Users\rnabo\AppData\Local\Temp\cc7TZyxJ.o
+ .debug_str     0x00002dc7      0x2b3 C:\Users\rnabo\AppData\Local\Temp\cccUs5LJ.o
+ .debug_str     0x00002dc7      0x3ff C:\Users\rnabo\AppData\Local\Temp\ccXxNyRR.o
+ .debug_str     0x00002dc7      0x2ff C:\Users\rnabo\AppData\Local\Temp\cc3tODEV.o
+ .debug_str     0x00002dc7      0x62c C:\Users\rnabo\AppData\Local\Temp\ccFifWS6.o
+ .debug_str     0x00002dc7      0x2e6 C:\Users\rnabo\AppData\Local\Temp\ccRxsfsm.o
+ .debug_str     0x00002dc7      0x35e C:\Users\rnabo\AppData\Local\Temp\cc9DnY7K.o
+ .debug_str     0x00002dc7      0x387 C:\Users\rnabo\AppData\Local\Temp\cc9ubNLg.o
+ .debug_str     0x00002dc7      0x3c2 C:\Users\rnabo\AppData\Local\Temp\ccRIBT4V.o
+ .debug_str     0x00002dc7      0x1ea C:\Users\rnabo\AppData\Local\Temp\ccNFxAHF.o
+ .debug_str     0x00002dc7      0x1e8 C:\Users\rnabo\AppData\Local\Temp\cc9V2jpt.o
+ .debug_str     0x00002dc7      0x1f5 C:\Users\rnabo\AppData\Local\Temp\ccd3LgKp.o
+ .debug_str     0x00002dc7      0x1b6 C:\Users\rnabo\AppData\Local\Temp\ccX99bNp.o
+ .debug_str     0x00002dc7      0x20b C:\Users\rnabo\AppData\Local\Temp\cc79VgIx.o
+ .debug_str     0x00002dc7      0x21f C:\Users\rnabo\AppData\Local\Temp\ccEbLPYB.o
+ .debug_str     0x00002dc7      0x7c3 C:\Users\rnabo\AppData\Local\Temp\cc51FzuO.o
+ .debug_str     0x00002dc7       0xb2 C:\Users\rnabo\AppData\Local\Temp\cc4DQJD4.o
+ .debug_str     0x00002dc7      0x223 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-exit.o)
+ .debug_str     0x00002dc7      0x795 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-findfp.o)
+ .debug_str     0x00002dc7      0x51d C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-fwalk.o)
+ .debug_str     0x00002dc7      0x57a C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-stdio.o)
+ .debug_str     0x00002dc7      0x211 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-memset.o)
+ .debug_str     0x00002dc7      0x503 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-closer.o)
+ .debug_str     0x00002dc7      0x52c C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-reent.o)
+ .debug_str     0x00002dc7      0x512 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-impure.o)
+ .debug_str     0x00002dc7      0x511 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-lseekr.o)
+ .debug_str     0x00002dc7      0x511 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-readr.o)
+ .debug_str     0x00002dc7      0x513 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-writer.o)
+ .debug_str     0x00002dc7      0x25e C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-init.o)
+ .debug_str     0x00002dc7      0x394 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-lock.o)
+ .debug_str     0x00002dc7      0x33a C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-__call_atexit.o)
+ .debug_str     0x00002dc7      0x23a C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-atexit.o)
+ .debug_str     0x00002dc7      0x67d C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-freer.o)
+ .debug_str     0x00002dc7      0x735 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-mallocr.o)
+ .debug_str     0x00002dc7      0x58f C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-mlock.o)
+ .debug_str     0x00002dc7      0x5d0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-fclose.o)
+ .debug_str     0x00002dc7      0x5d8 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-fflush.o)
+ .debug_str     0x00002dc7      0x516 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-sbrkr.o)
+ .debug_str     0x00002dc7      0x234 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-fini.o)
+ .debug_str     0x00002dc7      0x206 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-sysconf.o)
+ .debug_str     0x00002dc7      0x311 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-__atexit.o)
+ .debug_str     0x00002dc7      0x507 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-errno.o)
+
+.comment        0x00000000       0x43
+ .comment       0x00000000       0x43 C:\Users\rnabo\AppData\Local\Temp\ccqHtngl.o
+                                 0x44 (size before relaxing)
+ .comment       0x00000043       0x44 C:\Users\rnabo\AppData\Local\Temp\ccPTVWE1.o
+ .comment       0x00000043       0x44 C:\Users\rnabo\AppData\Local\Temp\ccmu40WQ.o
+ .comment       0x00000043       0x44 C:\Users\rnabo\AppData\Local\Temp\cc7TZyxJ.o
+ .comment       0x00000043       0x44 C:\Users\rnabo\AppData\Local\Temp\cccUs5LJ.o
+ .comment       0x00000043       0x44 C:\Users\rnabo\AppData\Local\Temp\ccXxNyRR.o
+ .comment       0x00000043       0x44 C:\Users\rnabo\AppData\Local\Temp\cc3tODEV.o
+ .comment       0x00000043       0x44 C:\Users\rnabo\AppData\Local\Temp\ccFifWS6.o
+ .comment       0x00000043       0x44 C:\Users\rnabo\AppData\Local\Temp\ccRxsfsm.o
+ .comment       0x00000043       0x44 C:\Users\rnabo\AppData\Local\Temp\cc9DnY7K.o
+ .comment       0x00000043       0x44 C:\Users\rnabo\AppData\Local\Temp\cc9ubNLg.o
+ .comment       0x00000043       0x44 C:\Users\rnabo\AppData\Local\Temp\ccRIBT4V.o
+ .comment       0x00000043       0x44 C:\Users\rnabo\AppData\Local\Temp\ccNFxAHF.o
+ .comment       0x00000043       0x44 C:\Users\rnabo\AppData\Local\Temp\cc9V2jpt.o
+ .comment       0x00000043       0x44 C:\Users\rnabo\AppData\Local\Temp\ccd3LgKp.o
+ .comment       0x00000043       0x44 C:\Users\rnabo\AppData\Local\Temp\ccX99bNp.o
+ .comment       0x00000043       0x44 C:\Users\rnabo\AppData\Local\Temp\cc79VgIx.o
+ .comment       0x00000043       0x44 C:\Users\rnabo\AppData\Local\Temp\ccEbLPYB.o
+ .comment       0x00000043       0x44 C:\Users\rnabo\AppData\Local\Temp\cc51FzuO.o
+ .comment       0x00000043       0x44 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-exit.o)
+ .comment       0x00000043       0x44 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-findfp.o)
+ .comment       0x00000043       0x44 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-fwalk.o)
+ .comment       0x00000043       0x44 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-stdio.o)
+ .comment       0x00000043       0x44 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-memset.o)
+ .comment       0x00000043       0x44 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-closer.o)
+ .comment       0x00000043       0x44 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-reent.o)
+ .comment       0x00000043       0x44 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-impure.o)
+ .comment       0x00000043       0x44 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-lseekr.o)
+ .comment       0x00000043       0x44 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-readr.o)
+ .comment       0x00000043       0x44 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-writer.o)
+ .comment       0x00000043       0x44 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-init.o)
+ .comment       0x00000043       0x44 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-lock.o)
+ .comment       0x00000043       0x44 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-__call_atexit.o)
+ .comment       0x00000043       0x44 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-atexit.o)
+ .comment       0x00000043       0x44 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-freer.o)
+ .comment       0x00000043       0x44 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-mallocr.o)
+ .comment       0x00000043       0x44 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-mlock.o)
+ .comment       0x00000043       0x44 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-fclose.o)
+ .comment       0x00000043       0x44 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-fflush.o)
+ .comment       0x00000043       0x44 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-sbrkr.o)
+ .comment       0x00000043       0x44 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-fini.o)
+ .comment       0x00000043       0x44 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-sysconf.o)
+ .comment       0x00000043       0x44 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-__atexit.o)
+ .comment       0x00000043       0x44 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-errno.o)
+
+.debug_frame    0x00000000      0xfd4
+ .debug_frame   0x00000000       0x28 C:\Users\rnabo\AppData\Local\Temp\ccqHtngl.o
+ .debug_frame   0x00000028       0x5c C:\Users\rnabo\AppData\Local\Temp\ccPTVWE1.o
+ .debug_frame   0x00000084       0x60 C:\Users\rnabo\AppData\Local\Temp\ccmu40WQ.o
+ .debug_frame   0x000000e4       0x78 C:\Users\rnabo\AppData\Local\Temp\cc7TZyxJ.o
+ .debug_frame   0x0000015c       0x74 C:\Users\rnabo\AppData\Local\Temp\cccUs5LJ.o
+ .debug_frame   0x000001d0      0x138 C:\Users\rnabo\AppData\Local\Temp\ccXxNyRR.o
+ .debug_frame   0x00000308       0x88 C:\Users\rnabo\AppData\Local\Temp\cc3tODEV.o
+ .debug_frame   0x00000390       0x74 C:\Users\rnabo\AppData\Local\Temp\ccFifWS6.o
+ .debug_frame   0x00000404       0x70 C:\Users\rnabo\AppData\Local\Temp\ccRxsfsm.o
+ .debug_frame   0x00000474       0xd0 C:\Users\rnabo\AppData\Local\Temp\cc9DnY7K.o
+ .debug_frame   0x00000544       0x30 C:\Users\rnabo\AppData\Local\Temp\cc9ubNLg.o
+ .debug_frame   0x00000574       0x7c C:\Users\rnabo\AppData\Local\Temp\ccRIBT4V.o
+ .debug_frame   0x000005f0       0x40 C:\Users\rnabo\AppData\Local\Temp\ccNFxAHF.o
+ .debug_frame   0x00000630       0x30 C:\Users\rnabo\AppData\Local\Temp\cc9V2jpt.o
+ .debug_frame   0x00000660       0x40 C:\Users\rnabo\AppData\Local\Temp\ccd3LgKp.o
+ .debug_frame   0x000006a0       0x28 C:\Users\rnabo\AppData\Local\Temp\ccX99bNp.o
+ .debug_frame   0x000006c8       0x40 C:\Users\rnabo\AppData\Local\Temp\cc79VgIx.o
+ .debug_frame   0x00000708       0x30 C:\Users\rnabo\AppData\Local\Temp\ccEbLPYB.o
+ .debug_frame   0x00000738       0x48 C:\Users\rnabo\AppData\Local\Temp\cc51FzuO.o
+ .debug_frame   0x00000780       0x44 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+dp/hard\libgcc.a(_aeabi_ldivmod.o)
+ .debug_frame   0x000007c4       0x34 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+dp/hard\libgcc.a(_udivmoddi4.o)
+ .debug_frame   0x000007f8       0x28 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-exit.o)
+ .debug_frame   0x00000820      0x13c C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-findfp.o)
+ .debug_frame   0x0000095c       0x34 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-fwalk.o)
+ .debug_frame   0x00000990       0x8c C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-stdio.o)
+ .debug_frame   0x00000a1c       0x2c C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-memset.o)
+ .debug_frame   0x00000a48       0x2c C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-closer.o)
+ .debug_frame   0x00000a74       0x3c C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-reent.o)
+ .debug_frame   0x00000ab0       0x2c C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-lseekr.o)
+ .debug_frame   0x00000adc       0x2c C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-readr.o)
+ .debug_frame   0x00000b08       0x2c C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-writer.o)
+ .debug_frame   0x00000b34       0x2c C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-init.o)
+ .debug_frame   0x00000b60       0xb0 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-lock.o)
+ .debug_frame   0x00000c10       0x5c C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-__call_atexit.o)
+ .debug_frame   0x00000c6c       0x20 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-atexit.o)
+ .debug_frame   0x00000c8c       0x84 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-freer.o)
+ .debug_frame   0x00000d10       0x4c C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-mallocr.o)
+ .debug_frame   0x00000d5c       0x30 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-mlock.o)
+ .debug_frame   0x00000d8c       0x3c C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-fclose.o)
+ .debug_frame   0x00000dc8       0x70 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-fflush.o)
+ .debug_frame   0x00000e38       0x2c C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-sbrkr.o)
+ .debug_frame   0x00000e64       0x34 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-fini.o)
+ .debug_frame   0x00000e98       0x28 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-sysconf.o)
+ .debug_frame   0x00000ec0       0x34 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-__atexit.o)
+ .debug_frame   0x00000ef4       0x20 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-errno.o)
+ .debug_frame   0x00000f14       0x20 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libnosys.a(close.o)
+ .debug_frame   0x00000f34       0x20 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libnosys.a(lseek.o)
+ .debug_frame   0x00000f54       0x20 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libnosys.a(read.o)
+ .debug_frame   0x00000f74       0x20 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libnosys.a(sbrk.o)
+ .debug_frame   0x00000f94       0x20 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libnosys.a(write.o)
+ .debug_frame   0x00000fb4       0x20 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libnosys.a(_exit.o)
+
+.debug_loclists
+                0x00000000     0x385c
+ .debug_loclists
+                0x00000000       0xc0 C:\Users\rnabo\AppData\Local\Temp\ccPTVWE1.o
+ .debug_loclists
+                0x000000c0       0xf2 C:\Users\rnabo\AppData\Local\Temp\ccmu40WQ.o
+ .debug_loclists
+                0x000001b2      0x129 C:\Users\rnabo\AppData\Local\Temp\cc7TZyxJ.o
+ .debug_loclists
+                0x000002db      0x1e2 C:\Users\rnabo\AppData\Local\Temp\cccUs5LJ.o
+ .debug_loclists
+                0x000004bd      0x42f C:\Users\rnabo\AppData\Local\Temp\ccXxNyRR.o
+ .debug_loclists
+                0x000008ec      0x14f C:\Users\rnabo\AppData\Local\Temp\cc3tODEV.o
+ .debug_loclists
+                0x00000a3b      0x288 C:\Users\rnabo\AppData\Local\Temp\ccFifWS6.o
+ .debug_loclists
+                0x00000cc3       0x8b C:\Users\rnabo\AppData\Local\Temp\ccRxsfsm.o
+ .debug_loclists
+                0x00000d4e      0x344 C:\Users\rnabo\AppData\Local\Temp\cc9DnY7K.o
+ .debug_loclists
+                0x00001092       0xc9 C:\Users\rnabo\AppData\Local\Temp\cc9ubNLg.o
+ .debug_loclists
+                0x0000115b      0x29f C:\Users\rnabo\AppData\Local\Temp\ccRIBT4V.o
+ .debug_loclists
+                0x000013fa       0x1b C:\Users\rnabo\AppData\Local\Temp\ccNFxAHF.o
+ .debug_loclists
+                0x00001415       0x4c C:\Users\rnabo\AppData\Local\Temp\cc9V2jpt.o
+ .debug_loclists
+                0x00001461       0x74 C:\Users\rnabo\AppData\Local\Temp\ccd3LgKp.o
+ .debug_loclists
+                0x000014d5       0xfa C:\Users\rnabo\AppData\Local\Temp\ccX99bNp.o
+ .debug_loclists
+                0x000015cf       0x3b C:\Users\rnabo\AppData\Local\Temp\cc79VgIx.o
+ .debug_loclists
+                0x0000160a       0x61 C:\Users\rnabo\AppData\Local\Temp\ccEbLPYB.o
+ .debug_loclists
+                0x0000166b      0x10f C:\Users\rnabo\AppData\Local\Temp\cc51FzuO.o
+ .debug_loclists
+                0x0000177a       0x20 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-exit.o)
+ .debug_loclists
+                0x0000179a      0x2d2 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-findfp.o)
+ .debug_loclists
+                0x00001a6c       0xa3 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-fwalk.o)
+ .debug_loclists
+                0x00001b0f      0x28e C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-stdio.o)
+ .debug_loclists
+                0x00001d9d      0x1a3 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-memset.o)
+ .debug_loclists
+                0x00001f40       0x58 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-closer.o)
+ .debug_loclists
+                0x00001f98       0x83 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-reent.o)
+ .debug_loclists
+                0x0000201b       0xb5 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-lseekr.o)
+ .debug_loclists
+                0x000020d0       0xb5 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-readr.o)
+ .debug_loclists
+                0x00002185       0xb5 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-writer.o)
+ .debug_loclists
+                0x0000223a       0x6f C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-init.o)
+ .debug_loclists
+                0x000022a9       0x29 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-lock.o)
+ .debug_loclists
+                0x000022d2      0x119 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-__call_atexit.o)
+ .debug_loclists
+                0x000023eb       0x30 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-atexit.o)
+ .debug_loclists
+                0x0000241b      0x4c3 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-freer.o)
+ .debug_loclists
+                0x000028de      0xa2a C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-mallocr.o)
+ .debug_loclists
+                0x00003308       0x46 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-mlock.o)
+ .debug_loclists
+                0x0000334e       0xe6 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-fclose.o)
+ .debug_loclists
+                0x00003434      0x2b6 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-fflush.o)
+ .debug_loclists
+                0x000036ea       0x58 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-sbrkr.o)
+ .debug_loclists
+                0x00003742       0x4c C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-fini.o)
+ .debug_loclists
+                0x0000378e       0x40 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-sysconf.o)
+ .debug_loclists
+                0x000037ce       0x8e C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-__atexit.o)
+
+.debug_rnglists
+                0x00000000      0x40e
+ .debug_rnglists
+                0x00000000       0x13 C:\Users\rnabo\AppData\Local\Temp\cccUs5LJ.o
+ .debug_rnglists
+                0x00000013       0x17 C:\Users\rnabo\AppData\Local\Temp\ccRIBT4V.o
+ .debug_rnglists
+                0x0000002a       0x19 C:\Users\rnabo\AppData\Local\Temp\cc4DQJD4.o
+ .debug_rnglists
+                0x00000043       0x13 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-exit.o)
+ .debug_rnglists
+                0x00000056       0xf2 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-findfp.o)
+ .debug_rnglists
+                0x00000148       0x13 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-fwalk.o)
+ .debug_rnglists
+                0x0000015b       0x2b C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-stdio.o)
+ .debug_rnglists
+                0x00000186       0x14 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-memset.o)
+ .debug_rnglists
+                0x0000019a       0x13 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-closer.o)
+ .debug_rnglists
+                0x000001ad       0x13 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-reent.o)
+ .debug_rnglists
+                0x000001c0       0x13 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-lseekr.o)
+ .debug_rnglists
+                0x000001d3       0x13 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-readr.o)
+ .debug_rnglists
+                0x000001e6       0x13 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-writer.o)
+ .debug_rnglists
+                0x000001f9       0x13 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-init.o)
+ .debug_rnglists
+                0x0000020c       0x49 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-lock.o)
+ .debug_rnglists
+                0x00000255       0x3d C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-__call_atexit.o)
+ .debug_rnglists
+                0x00000292       0x13 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-atexit.o)
+ .debug_rnglists
+                0x000002a5       0x1b C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-freer.o)
+ .debug_rnglists
+                0x000002c0       0x3c C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-mallocr.o)
+ .debug_rnglists
+                0x000002fc       0x19 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-mlock.o)
+ .debug_rnglists
+                0x00000315       0x28 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-fclose.o)
+ .debug_rnglists
+                0x0000033d       0x71 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-fflush.o)
+ .debug_rnglists
+                0x000003ae       0x13 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-sbrkr.o)
+ .debug_rnglists
+                0x000003c1       0x13 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-fini.o)
+ .debug_rnglists
+                0x000003d4       0x13 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-sysconf.o)
+ .debug_rnglists
+                0x000003e7       0x14 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-__atexit.o)
+ .debug_rnglists
+                0x000003fb       0x13 C:/ST/STM32CubeCLT_1.22.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+dp/hard\libg.a(libc_a-errno.o)
+
+.debug_line_str
+                0x00000000       0x96
+ .debug_line_str
+                0x00000000       0x96 C:\Users\rnabo\AppData\Local\Temp\cc4DQJD4.o
